@@ -1,0 +1,10 @@
+USPS	GEOID	ANSICODE	NAME	ALAND	AWATER	ALAND_SQMI	AWATER_SQMI	INTPTLAT	INTPTLONG                                                                                                               
+CT	09110	02830244	Capitol Planning Region	2660820519	48788205	1027.349	18.837	41.81697	-72.575886                                                                                                       
+CT	09120	02830245	Greater Bridgeport Planning Region	363067866	253764138	140.181	97.979	41.184558	-73.209401                                                                                            
+CT	09130	02830246	Lower Connecticut River Valley Planning Region	1098452316	241091042	424.115	93.086	41.420307	-72.493525                                                                               
+CT	09140	02830249	Naugatuck Valley Planning Region	1069106360	22747873	412.784	8.783	41.518931	-73.087906                                                                                               
+CT	09150	02830250	Northeastern Connecticut Planning Region	1434581261	23987846	553.895	9.262	41.842375	-71.972655                                                                                       
+CT	09160	02830251	Northwest Hills Planning Region	2037392865	55597912	786.642	21.466	41.854809	-73.221494                                                                                               
+CT	09170	02830252	South Central Connecticut Planning Region	950963145	653739737	367.169	252.41	41.290167	-72.837024                                                                                     
+CT	09180	02830253	Southeastern Connecticut Planning Region	1549162983	216462800	598.135	83.577	41.484769	-72.101666                                                                                     
+CT	09190	02830254	Western Connecticut Planning Region	1378202959	300184873	532.127	115.902	41.279055	-73.44655                                                                                          

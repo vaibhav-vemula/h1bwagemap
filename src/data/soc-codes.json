@@ -1,0 +1,3394 @@
+[
+  {
+    "soc_code": "11-1011",
+    "title": "Chief Executives"
+  },
+  {
+    "soc_code": "11-1021",
+    "title": "General and Operations Managers"
+  },
+  {
+    "soc_code": "11-1031",
+    "title": "Legislators"
+  },
+  {
+    "soc_code": "11-2011",
+    "title": "Advertising and Promotions Managers"
+  },
+  {
+    "soc_code": "11-2021",
+    "title": "Marketing Managers"
+  },
+  {
+    "soc_code": "11-2022",
+    "title": "Sales Managers"
+  },
+  {
+    "soc_code": "11-2032",
+    "title": "Public Relations Managers"
+  },
+  {
+    "soc_code": "11-2033",
+    "title": "Fundraising Managers"
+  },
+  {
+    "soc_code": "11-3012",
+    "title": "Administrative Services Managers"
+  },
+  {
+    "soc_code": "11-3013",
+    "title": "Facilities Managers"
+  },
+  {
+    "soc_code": "11-3021",
+    "title": "Computer and Information Systems Managers"
+  },
+  {
+    "soc_code": "11-3031",
+    "title": "Financial Managers"
+  },
+  {
+    "soc_code": "11-3051",
+    "title": "Industrial Production Managers"
+  },
+  {
+    "soc_code": "11-3061",
+    "title": "Purchasing Managers"
+  },
+  {
+    "soc_code": "11-3071",
+    "title": "Transportation"
+  },
+  {
+    "soc_code": "11-3111",
+    "title": "Compensation and Benefits Managers"
+  },
+  {
+    "soc_code": "11-3121",
+    "title": "Human Resources Managers"
+  },
+  {
+    "soc_code": "11-3131",
+    "title": "Training and Development Managers"
+  },
+  {
+    "soc_code": "11-9013",
+    "title": "Farmers"
+  },
+  {
+    "soc_code": "11-9021",
+    "title": "Construction Managers"
+  },
+  {
+    "soc_code": "11-9031",
+    "title": "Education and Childcare Administrators"
+  },
+  {
+    "soc_code": "11-9032",
+    "title": "Education Administrators"
+  },
+  {
+    "soc_code": "11-9033",
+    "title": "Education Administrators"
+  },
+  {
+    "soc_code": "11-9039",
+    "title": "Education Administrators"
+  },
+  {
+    "soc_code": "11-9041",
+    "title": "Architectural and Engineering Managers"
+  },
+  {
+    "soc_code": "11-9051",
+    "title": "Food Service Managers"
+  },
+  {
+    "soc_code": "11-9071",
+    "title": "Gambling Managers"
+  },
+  {
+    "soc_code": "11-9072",
+    "title": "Entertainment and Recreation Managers"
+  },
+  {
+    "soc_code": "11-9081",
+    "title": "Lodging Managers"
+  },
+  {
+    "soc_code": "11-9111",
+    "title": "Medical and Health Services Managers"
+  },
+  {
+    "soc_code": "11-9121",
+    "title": "Natural Sciences Managers"
+  },
+  {
+    "soc_code": "11-9131",
+    "title": "Postmasters and Mail Superintendents"
+  },
+  {
+    "soc_code": "11-9141",
+    "title": "Property"
+  },
+  {
+    "soc_code": "11-9151",
+    "title": "Social and Community Service Managers"
+  },
+  {
+    "soc_code": "11-9161",
+    "title": "Emergency Management Directors"
+  },
+  {
+    "soc_code": "11-9171",
+    "title": "Funeral Home Managers"
+  },
+  {
+    "soc_code": "11-9179",
+    "title": "Personal Service Managers"
+  },
+  {
+    "soc_code": "11-9199",
+    "title": "Managers"
+  },
+  {
+    "soc_code": "13-1011",
+    "title": "Agents and Business Managers of Artists"
+  },
+  {
+    "soc_code": "13-1021",
+    "title": "Buyers and Purchasing Agents"
+  },
+  {
+    "soc_code": "13-1022",
+    "title": "Wholesale and Retail Buyers"
+  },
+  {
+    "soc_code": "13-1023",
+    "title": "Purchasing Agents"
+  },
+  {
+    "soc_code": "13-1031",
+    "title": "Claims Adjusters"
+  },
+  {
+    "soc_code": "13-1032",
+    "title": "Insurance Appraisers"
+  },
+  {
+    "soc_code": "13-1041",
+    "title": "Compliance Officers"
+  },
+  {
+    "soc_code": "13-1051",
+    "title": "Cost Estimators"
+  },
+  {
+    "soc_code": "13-1071",
+    "title": "Human Resources Specialists"
+  },
+  {
+    "soc_code": "13-1074",
+    "title": "Farm Labor Contractors"
+  },
+  {
+    "soc_code": "13-1075",
+    "title": "Labor Relations Specialists"
+  },
+  {
+    "soc_code": "13-1081",
+    "title": "Logisticians"
+  },
+  {
+    "soc_code": "13-1082",
+    "title": "Project Management Specialists"
+  },
+  {
+    "soc_code": "13-1111",
+    "title": "Management Analysts"
+  },
+  {
+    "soc_code": "13-1121",
+    "title": "Meeting"
+  },
+  {
+    "soc_code": "13-1131",
+    "title": "Fundraisers"
+  },
+  {
+    "soc_code": "13-1141",
+    "title": "Compensation"
+  },
+  {
+    "soc_code": "13-1151",
+    "title": "Training and Development Specialists"
+  },
+  {
+    "soc_code": "13-1161",
+    "title": "Market Research Analysts and Marketing Specialists"
+  },
+  {
+    "soc_code": "13-1199",
+    "title": "Business Operations Specialists"
+  },
+  {
+    "soc_code": "13-2011",
+    "title": "Accountants and Auditors"
+  },
+  {
+    "soc_code": "13-2022",
+    "title": "Appraisers of Personal and Business Property"
+  },
+  {
+    "soc_code": "13-2023",
+    "title": "Appraisers and Assessors of Real Estate"
+  },
+  {
+    "soc_code": "13-2031",
+    "title": "Budget Analysts"
+  },
+  {
+    "soc_code": "13-2041",
+    "title": "Credit Analysts"
+  },
+  {
+    "soc_code": "13-2051",
+    "title": "Financial and Investment Analysts"
+  },
+  {
+    "soc_code": "13-2052",
+    "title": "Personal Financial Advisors"
+  },
+  {
+    "soc_code": "13-2053",
+    "title": "Insurance Underwriters"
+  },
+  {
+    "soc_code": "13-2054",
+    "title": "Financial Risk Specialists"
+  },
+  {
+    "soc_code": "13-2061",
+    "title": "Financial Examiners"
+  },
+  {
+    "soc_code": "13-2071",
+    "title": "Credit Counselors"
+  },
+  {
+    "soc_code": "13-2072",
+    "title": "Loan Officers"
+  },
+  {
+    "soc_code": "13-2081",
+    "title": "Tax Examiners and Collectors"
+  },
+  {
+    "soc_code": "13-2082",
+    "title": "Tax Preparers"
+  },
+  {
+    "soc_code": "13-2099",
+    "title": "Financial Specialists"
+  },
+  {
+    "soc_code": "15-1211",
+    "title": "Computer Systems Analysts"
+  },
+  {
+    "soc_code": "15-1212",
+    "title": "Information Security Analysts"
+  },
+  {
+    "soc_code": "15-1221",
+    "title": "Computer and Information Research Scientists"
+  },
+  {
+    "soc_code": "15-1231",
+    "title": "Computer Network Support Specialists"
+  },
+  {
+    "soc_code": "15-1232",
+    "title": "Computer User Support Specialists"
+  },
+  {
+    "soc_code": "15-1241",
+    "title": "Computer Network Architects"
+  },
+  {
+    "soc_code": "15-1242",
+    "title": "Database Administrators"
+  },
+  {
+    "soc_code": "15-1243",
+    "title": "Database Architects"
+  },
+  {
+    "soc_code": "15-1244",
+    "title": "Network and Computer Systems Administrators"
+  },
+  {
+    "soc_code": "15-1251",
+    "title": "Computer Programmers"
+  },
+  {
+    "soc_code": "15-1252",
+    "title": "Software Developers"
+  },
+  {
+    "soc_code": "15-1253",
+    "title": "Software Quality Assurance Analysts and Testers"
+  },
+  {
+    "soc_code": "15-1254",
+    "title": "Web Developers"
+  },
+  {
+    "soc_code": "15-1255",
+    "title": "Web and Digital Interface Designers"
+  },
+  {
+    "soc_code": "15-1299",
+    "title": "Computer Occupations"
+  },
+  {
+    "soc_code": "15-2011",
+    "title": "Actuaries"
+  },
+  {
+    "soc_code": "15-2021",
+    "title": "Mathematicians"
+  },
+  {
+    "soc_code": "15-2031",
+    "title": "Operations Research Analysts"
+  },
+  {
+    "soc_code": "15-2041",
+    "title": "Statisticians"
+  },
+  {
+    "soc_code": "15-2051",
+    "title": "Data Scientists"
+  },
+  {
+    "soc_code": "15-2099",
+    "title": "Mathematical Science Occupations"
+  },
+  {
+    "soc_code": "17-1011",
+    "title": "Architects"
+  },
+  {
+    "soc_code": "17-1012",
+    "title": "Landscape Architects"
+  },
+  {
+    "soc_code": "17-1021",
+    "title": "Cartographers and Photogrammetrists"
+  },
+  {
+    "soc_code": "17-1022",
+    "title": "Surveyors"
+  },
+  {
+    "soc_code": "17-2011",
+    "title": "Aerospace Engineers"
+  },
+  {
+    "soc_code": "17-2021",
+    "title": "Agricultural Engineers"
+  },
+  {
+    "soc_code": "17-2031",
+    "title": "Bioengineers and Biomedical Engineers"
+  },
+  {
+    "soc_code": "17-2041",
+    "title": "Chemical Engineers"
+  },
+  {
+    "soc_code": "17-2051",
+    "title": "Civil Engineers"
+  },
+  {
+    "soc_code": "17-2061",
+    "title": "Computer Hardware Engineers"
+  },
+  {
+    "soc_code": "17-2071",
+    "title": "Electrical Engineers"
+  },
+  {
+    "soc_code": "17-2072",
+    "title": "Electronics Engineers"
+  },
+  {
+    "soc_code": "17-2081",
+    "title": "Environmental Engineers"
+  },
+  {
+    "soc_code": "17-2111",
+    "title": "Health and Safety Engineers"
+  },
+  {
+    "soc_code": "17-2112",
+    "title": "Industrial Engineers"
+  },
+  {
+    "soc_code": "17-2121",
+    "title": "Marine Engineers and Naval Architects"
+  },
+  {
+    "soc_code": "17-2131",
+    "title": "Materials Engineers"
+  },
+  {
+    "soc_code": "17-2141",
+    "title": "Mechanical Engineers"
+  },
+  {
+    "soc_code": "17-2151",
+    "title": "Mining and Geological Engineers"
+  },
+  {
+    "soc_code": "17-2161",
+    "title": "Nuclear Engineers"
+  },
+  {
+    "soc_code": "17-2171",
+    "title": "Petroleum Engineers"
+  },
+  {
+    "soc_code": "17-2199",
+    "title": "Engineers"
+  },
+  {
+    "soc_code": "17-3011",
+    "title": "Architectural and Civil Drafters"
+  },
+  {
+    "soc_code": "17-3012",
+    "title": "Electrical and Electronics Drafters"
+  },
+  {
+    "soc_code": "17-3013",
+    "title": "Mechanical Drafters"
+  },
+  {
+    "soc_code": "17-3019",
+    "title": "Drafters"
+  },
+  {
+    "soc_code": "17-3021",
+    "title": "Aerospace Engineering and Operations Technologists and Technicians"
+  },
+  {
+    "soc_code": "17-3022",
+    "title": "Civil Engineering Technologists and Technicians"
+  },
+  {
+    "soc_code": "17-3023",
+    "title": "Electrical and Electronic Engineering Technologists and Technicians"
+  },
+  {
+    "soc_code": "17-3024",
+    "title": "Electro-Mechanical and Mechatronics Technologists and Technicians"
+  },
+  {
+    "soc_code": "17-3025",
+    "title": "Environmental Engineering Technologists and Technicians"
+  },
+  {
+    "soc_code": "17-3026",
+    "title": "Industrial Engineering Technologists and Technicians"
+  },
+  {
+    "soc_code": "17-3027",
+    "title": "Mechanical Engineering Technologists and Technicians"
+  },
+  {
+    "soc_code": "17-3028",
+    "title": "Calibration Technologists and Technicians"
+  },
+  {
+    "soc_code": "17-3029",
+    "title": "Engineering Technologists and Technicians"
+  },
+  {
+    "soc_code": "17-3031",
+    "title": "Surveying and Mapping Technicians"
+  },
+  {
+    "soc_code": "19-1011",
+    "title": "Animal Scientists"
+  },
+  {
+    "soc_code": "19-1012",
+    "title": "Food Scientists and Technologists"
+  },
+  {
+    "soc_code": "19-1013",
+    "title": "Soil and Plant Scientists"
+  },
+  {
+    "soc_code": "19-1021",
+    "title": "Biochemists and Biophysicists"
+  },
+  {
+    "soc_code": "19-1022",
+    "title": "Microbiologists"
+  },
+  {
+    "soc_code": "19-1023",
+    "title": "Zoologists and Wildlife Biologists"
+  },
+  {
+    "soc_code": "19-1029",
+    "title": "Biological Scientists"
+  },
+  {
+    "soc_code": "19-1031",
+    "title": "Conservation Scientists"
+  },
+  {
+    "soc_code": "19-1032",
+    "title": "Foresters"
+  },
+  {
+    "soc_code": "19-1041",
+    "title": "Epidemiologists"
+  },
+  {
+    "soc_code": "19-1042",
+    "title": "Medical Scientists"
+  },
+  {
+    "soc_code": "19-1099",
+    "title": "Life Scientists"
+  },
+  {
+    "soc_code": "19-2011",
+    "title": "Astronomers"
+  },
+  {
+    "soc_code": "19-2012",
+    "title": "Physicists"
+  },
+  {
+    "soc_code": "19-2021",
+    "title": "Atmospheric and Space Scientists"
+  },
+  {
+    "soc_code": "19-2031",
+    "title": "Chemists"
+  },
+  {
+    "soc_code": "19-2032",
+    "title": "Materials Scientists"
+  },
+  {
+    "soc_code": "19-2041",
+    "title": "Environmental Scientists and Specialists"
+  },
+  {
+    "soc_code": "19-2042",
+    "title": "Geoscientists"
+  },
+  {
+    "soc_code": "19-2043",
+    "title": "Hydrologists"
+  },
+  {
+    "soc_code": "19-2099",
+    "title": "Physical Scientists"
+  },
+  {
+    "soc_code": "19-3011",
+    "title": "Economists"
+  },
+  {
+    "soc_code": "19-3022",
+    "title": "Survey Researchers"
+  },
+  {
+    "soc_code": "19-3032",
+    "title": "Industrial-Organizational Psychologists"
+  },
+  {
+    "soc_code": "19-3033",
+    "title": "Clinical and Counseling Psychologists"
+  },
+  {
+    "soc_code": "19-3034",
+    "title": "School Psychologists"
+  },
+  {
+    "soc_code": "19-3039",
+    "title": "Psychologists"
+  },
+  {
+    "soc_code": "19-3041",
+    "title": "Sociologists"
+  },
+  {
+    "soc_code": "19-3051",
+    "title": "Urban and Regional Planners"
+  },
+  {
+    "soc_code": "19-3091",
+    "title": "Anthropologists and Archeologists"
+  },
+  {
+    "soc_code": "19-3092",
+    "title": "Geographers"
+  },
+  {
+    "soc_code": "19-3093",
+    "title": "Historians"
+  },
+  {
+    "soc_code": "19-3094",
+    "title": "Political Scientists"
+  },
+  {
+    "soc_code": "19-3099",
+    "title": "Social Scientists and Related Workers"
+  },
+  {
+    "soc_code": "19-4012",
+    "title": "Agricultural Technicians"
+  },
+  {
+    "soc_code": "19-4013",
+    "title": "Food Science Technicians"
+  },
+  {
+    "soc_code": "19-4021",
+    "title": "Biological Technicians"
+  },
+  {
+    "soc_code": "19-4031",
+    "title": "Chemical Technicians"
+  },
+  {
+    "soc_code": "19-4042",
+    "title": "Environmental Science and Protection Technicians"
+  },
+  {
+    "soc_code": "19-4043",
+    "title": "Geological Technicians"
+  },
+  {
+    "soc_code": "19-4044",
+    "title": "Hydrologic Technicians"
+  },
+  {
+    "soc_code": "19-4051",
+    "title": "Nuclear Technicians"
+  },
+  {
+    "soc_code": "19-4061",
+    "title": "Social Science Research Assistants"
+  },
+  {
+    "soc_code": "19-4071",
+    "title": "Forest and Conservation Technicians"
+  },
+  {
+    "soc_code": "19-4092",
+    "title": "Forensic Science Technicians"
+  },
+  {
+    "soc_code": "19-4099",
+    "title": "Life"
+  },
+  {
+    "soc_code": "19-5011",
+    "title": "Occupational Health and Safety Specialists"
+  },
+  {
+    "soc_code": "19-5012",
+    "title": "Occupational Health and Safety Technicians"
+  },
+  {
+    "soc_code": "21-1011",
+    "title": "Substance Abuse and Behavioral Disorder Counselors"
+  },
+  {
+    "soc_code": "21-1012",
+    "title": "Educational"
+  },
+  {
+    "soc_code": "21-1013",
+    "title": "Marriage and Family Therapists"
+  },
+  {
+    "soc_code": "21-1014",
+    "title": "Mental Health Counselors"
+  },
+  {
+    "soc_code": "21-1015",
+    "title": "Rehabilitation Counselors"
+  },
+  {
+    "soc_code": "21-1019",
+    "title": "Counselors"
+  },
+  {
+    "soc_code": "21-1021",
+    "title": "Child"
+  },
+  {
+    "soc_code": "21-1022",
+    "title": "Healthcare Social Workers"
+  },
+  {
+    "soc_code": "21-1023",
+    "title": "Mental Health and Substance Abuse Social Workers"
+  },
+  {
+    "soc_code": "21-1029",
+    "title": "Social Workers"
+  },
+  {
+    "soc_code": "21-1091",
+    "title": "Health Education Specialists"
+  },
+  {
+    "soc_code": "21-1092",
+    "title": "Probation Officers and Correctional Treatment Specialists"
+  },
+  {
+    "soc_code": "21-1093",
+    "title": "Social and Human Service Assistants"
+  },
+  {
+    "soc_code": "21-1094",
+    "title": "Community Health Workers"
+  },
+  {
+    "soc_code": "21-1099",
+    "title": "Community and Social Service Specialists"
+  },
+  {
+    "soc_code": "21-2011",
+    "title": "Clergy"
+  },
+  {
+    "soc_code": "21-2021",
+    "title": "Directors"
+  },
+  {
+    "soc_code": "21-2099",
+    "title": "Religious Workers"
+  },
+  {
+    "soc_code": "23-1011",
+    "title": "Lawyers"
+  },
+  {
+    "soc_code": "23-1012",
+    "title": "Judicial Law Clerks"
+  },
+  {
+    "soc_code": "23-1021",
+    "title": "Administrative Law Judges"
+  },
+  {
+    "soc_code": "23-1022",
+    "title": "Arbitrators"
+  },
+  {
+    "soc_code": "23-1023",
+    "title": "Judges"
+  },
+  {
+    "soc_code": "23-2011",
+    "title": "Paralegals and Legal Assistants"
+  },
+  {
+    "soc_code": "23-2093",
+    "title": "Title Examiners"
+  },
+  {
+    "soc_code": "23-2099",
+    "title": "Legal Support Workers"
+  },
+  {
+    "soc_code": "25-1011",
+    "title": "Business Teachers"
+  },
+  {
+    "soc_code": "25-1021",
+    "title": "Computer Science Teachers"
+  },
+  {
+    "soc_code": "25-1022",
+    "title": "Mathematical Science Teachers"
+  },
+  {
+    "soc_code": "25-1031",
+    "title": "Architecture Teachers"
+  },
+  {
+    "soc_code": "25-1032",
+    "title": "Engineering Teachers"
+  },
+  {
+    "soc_code": "25-1041",
+    "title": "Agricultural Sciences Teachers"
+  },
+  {
+    "soc_code": "25-1042",
+    "title": "Biological Science Teachers"
+  },
+  {
+    "soc_code": "25-1043",
+    "title": "Forestry and Conservation Science Teachers"
+  },
+  {
+    "soc_code": "25-1051",
+    "title": "Atmospheric"
+  },
+  {
+    "soc_code": "25-1052",
+    "title": "Chemistry Teachers"
+  },
+  {
+    "soc_code": "25-1053",
+    "title": "Environmental Science Teachers"
+  },
+  {
+    "soc_code": "25-1054",
+    "title": "Physics Teachers"
+  },
+  {
+    "soc_code": "25-1061",
+    "title": "Anthropology and Archeology Teachers"
+  },
+  {
+    "soc_code": "25-1062",
+    "title": "Area"
+  },
+  {
+    "soc_code": "25-1063",
+    "title": "Economics Teachers"
+  },
+  {
+    "soc_code": "25-1064",
+    "title": "Geography Teachers"
+  },
+  {
+    "soc_code": "25-1065",
+    "title": "Political Science Teachers"
+  },
+  {
+    "soc_code": "25-1066",
+    "title": "Psychology Teachers"
+  },
+  {
+    "soc_code": "25-1067",
+    "title": "Sociology Teachers"
+  },
+  {
+    "soc_code": "25-1069",
+    "title": "Social Sciences Teachers"
+  },
+  {
+    "soc_code": "25-1071",
+    "title": "Health Specialties Teachers"
+  },
+  {
+    "soc_code": "25-1072",
+    "title": "Nursing Instructors and Teachers"
+  },
+  {
+    "soc_code": "25-1081",
+    "title": "Education Teachers"
+  },
+  {
+    "soc_code": "25-1082",
+    "title": "Library Science Teachers"
+  },
+  {
+    "soc_code": "25-1111",
+    "title": "Criminal Justice and Law Enforcement Teachers"
+  },
+  {
+    "soc_code": "25-1112",
+    "title": "Law Teachers"
+  },
+  {
+    "soc_code": "25-1113",
+    "title": "Social Work Teachers"
+  },
+  {
+    "soc_code": "25-1121",
+    "title": "Art"
+  },
+  {
+    "soc_code": "25-1122",
+    "title": "Communications Teachers"
+  },
+  {
+    "soc_code": "25-1123",
+    "title": "English Language and Literature Teachers"
+  },
+  {
+    "soc_code": "25-1124",
+    "title": "Foreign Language and Literature Teachers"
+  },
+  {
+    "soc_code": "25-1125",
+    "title": "History Teachers"
+  },
+  {
+    "soc_code": "25-1126",
+    "title": "Philosophy and Religion Teachers"
+  },
+  {
+    "soc_code": "25-1192",
+    "title": "Family and Consumer Sciences Teachers"
+  },
+  {
+    "soc_code": "25-1193",
+    "title": "Recreation and Fitness Studies Teachers"
+  },
+  {
+    "soc_code": "25-1194",
+    "title": "Career/Technical Education Teachers"
+  },
+  {
+    "soc_code": "25-1199",
+    "title": "Postsecondary Teachers"
+  },
+  {
+    "soc_code": "25-2011",
+    "title": "Preschool Teachers"
+  },
+  {
+    "soc_code": "25-2012",
+    "title": "Kindergarten Teachers"
+  },
+  {
+    "soc_code": "25-2021",
+    "title": "Elementary School Teachers"
+  },
+  {
+    "soc_code": "25-2022",
+    "title": "Middle School Teachers"
+  },
+  {
+    "soc_code": "25-2023",
+    "title": "Career/Technical Education Teachers"
+  },
+  {
+    "soc_code": "25-2031",
+    "title": "Secondary School Teachers"
+  },
+  {
+    "soc_code": "25-2032",
+    "title": "Career/Technical Education Teachers"
+  },
+  {
+    "soc_code": "25-2051",
+    "title": "Special Education Teachers"
+  },
+  {
+    "soc_code": "25-2055",
+    "title": "Special Education Teachers"
+  },
+  {
+    "soc_code": "25-2056",
+    "title": "Special Education Teachers"
+  },
+  {
+    "soc_code": "25-2057",
+    "title": "Special Education Teachers"
+  },
+  {
+    "soc_code": "25-2058",
+    "title": "Special Education Teachers"
+  },
+  {
+    "soc_code": "25-2059",
+    "title": "Special Education Teachers"
+  },
+  {
+    "soc_code": "25-3011",
+    "title": "Adult Basic Education"
+  },
+  {
+    "soc_code": "25-3021",
+    "title": "Self-Enrichment Teachers"
+  },
+  {
+    "soc_code": "25-3031",
+    "title": "Substitute Teachers"
+  },
+  {
+    "soc_code": "25-3041",
+    "title": "Tutors"
+  },
+  {
+    "soc_code": "25-3099",
+    "title": "Teachers and Instructors"
+  },
+  {
+    "soc_code": "25-4011",
+    "title": "Archivists"
+  },
+  {
+    "soc_code": "25-4012",
+    "title": "Curators"
+  },
+  {
+    "soc_code": "25-4013",
+    "title": "Museum Technicians and Conservators"
+  },
+  {
+    "soc_code": "25-4022",
+    "title": "Librarians and Media Collections Specialists"
+  },
+  {
+    "soc_code": "25-4031",
+    "title": "Library Technicians"
+  },
+  {
+    "soc_code": "25-9021",
+    "title": "Farm and Home Management Educators"
+  },
+  {
+    "soc_code": "25-9031",
+    "title": "Instructional Coordinators"
+  },
+  {
+    "soc_code": "25-9042",
+    "title": "Teaching Assistants"
+  },
+  {
+    "soc_code": "25-9043",
+    "title": "Teaching Assistants"
+  },
+  {
+    "soc_code": "25-9044",
+    "title": "Teaching Assistants"
+  },
+  {
+    "soc_code": "25-9049",
+    "title": "Teaching Assistants"
+  },
+  {
+    "soc_code": "25-9099",
+    "title": "Educational Instruction and Library Workers"
+  },
+  {
+    "soc_code": "27-1011",
+    "title": "Art Directors"
+  },
+  {
+    "soc_code": "27-1012",
+    "title": "Craft Artists"
+  },
+  {
+    "soc_code": "27-1013",
+    "title": "Fine Artists"
+  },
+  {
+    "soc_code": "27-1014",
+    "title": "Special Effects Artists and Animators"
+  },
+  {
+    "soc_code": "27-1019",
+    "title": "Artists and Related Workers"
+  },
+  {
+    "soc_code": "27-1021",
+    "title": "Commercial and Industrial Designers"
+  },
+  {
+    "soc_code": "27-1022",
+    "title": "Fashion Designers"
+  },
+  {
+    "soc_code": "27-1023",
+    "title": "Floral Designers"
+  },
+  {
+    "soc_code": "27-1024",
+    "title": "Graphic Designers"
+  },
+  {
+    "soc_code": "27-1025",
+    "title": "Interior Designers"
+  },
+  {
+    "soc_code": "27-1026",
+    "title": "Merchandise Displayers and Window Trimmers"
+  },
+  {
+    "soc_code": "27-1027",
+    "title": "Set and Exhibit Designers"
+  },
+  {
+    "soc_code": "27-1029",
+    "title": "Designers"
+  },
+  {
+    "soc_code": "27-2011",
+    "title": "Actors"
+  },
+  {
+    "soc_code": "27-2012",
+    "title": "Producers and Directors"
+  },
+  {
+    "soc_code": "27-2021",
+    "title": "Athletes and Sports Competitors"
+  },
+  {
+    "soc_code": "27-2022",
+    "title": "Coaches and Scouts"
+  },
+  {
+    "soc_code": "27-2023",
+    "title": "Umpires"
+  },
+  {
+    "soc_code": "27-2031",
+    "title": "Dancers"
+  },
+  {
+    "soc_code": "27-2032",
+    "title": "Choreographers"
+  },
+  {
+    "soc_code": "27-2041",
+    "title": "Music Directors and Composers"
+  },
+  {
+    "soc_code": "27-2042",
+    "title": "Musicians and Singers"
+  },
+  {
+    "soc_code": "27-2091",
+    "title": "Disc Jockeys"
+  },
+  {
+    "soc_code": "27-2099",
+    "title": "Entertainers and Performers"
+  },
+  {
+    "soc_code": "27-3011",
+    "title": "Broadcast Announcers and Radio Disc Jockeys"
+  },
+  {
+    "soc_code": "27-3023",
+    "title": "News Analysts"
+  },
+  {
+    "soc_code": "27-3031",
+    "title": "Public Relations Specialists"
+  },
+  {
+    "soc_code": "27-3041",
+    "title": "Editors"
+  },
+  {
+    "soc_code": "27-3042",
+    "title": "Technical Writers"
+  },
+  {
+    "soc_code": "27-3043",
+    "title": "Writers and Authors"
+  },
+  {
+    "soc_code": "27-3091",
+    "title": "Interpreters and Translators"
+  },
+  {
+    "soc_code": "27-3092",
+    "title": "Court Reporters and Simultaneous Captioners"
+  },
+  {
+    "soc_code": "27-3099",
+    "title": "Media and Communication Workers"
+  },
+  {
+    "soc_code": "27-4011",
+    "title": "Audio and Video Technicians"
+  },
+  {
+    "soc_code": "27-4012",
+    "title": "Broadcast Technicians"
+  },
+  {
+    "soc_code": "27-4014",
+    "title": "Sound Engineering Technicians"
+  },
+  {
+    "soc_code": "27-4015",
+    "title": "Lighting Technicians"
+  },
+  {
+    "soc_code": "27-4021",
+    "title": "Photographers"
+  },
+  {
+    "soc_code": "27-4031",
+    "title": "Camera Operators"
+  },
+  {
+    "soc_code": "27-4032",
+    "title": "Film and Video Editors"
+  },
+  {
+    "soc_code": "27-4099",
+    "title": "Media and Communication Equipment Workers"
+  },
+  {
+    "soc_code": "29-1011",
+    "title": "Chiropractors"
+  },
+  {
+    "soc_code": "29-1021",
+    "title": "Dentists"
+  },
+  {
+    "soc_code": "29-1022",
+    "title": "Oral and Maxillofacial Surgeons"
+  },
+  {
+    "soc_code": "29-1023",
+    "title": "Orthodontists"
+  },
+  {
+    "soc_code": "29-1024",
+    "title": "Prosthodontists"
+  },
+  {
+    "soc_code": "29-1029",
+    "title": "Dentists"
+  },
+  {
+    "soc_code": "29-1031",
+    "title": "Dietitians and Nutritionists"
+  },
+  {
+    "soc_code": "29-1041",
+    "title": "Optometrists"
+  },
+  {
+    "soc_code": "29-1051",
+    "title": "Pharmacists"
+  },
+  {
+    "soc_code": "29-1071",
+    "title": "Physician Assistants"
+  },
+  {
+    "soc_code": "29-1081",
+    "title": "Podiatrists"
+  },
+  {
+    "soc_code": "29-1122",
+    "title": "Occupational Therapists"
+  },
+  {
+    "soc_code": "29-1123",
+    "title": "Physical Therapists"
+  },
+  {
+    "soc_code": "29-1124",
+    "title": "Radiation Therapists"
+  },
+  {
+    "soc_code": "29-1125",
+    "title": "Recreational Therapists"
+  },
+  {
+    "soc_code": "29-1126",
+    "title": "Respiratory Therapists"
+  },
+  {
+    "soc_code": "29-1127",
+    "title": "Speech-Language Pathologists"
+  },
+  {
+    "soc_code": "29-1128",
+    "title": "Exercise Physiologists"
+  },
+  {
+    "soc_code": "29-1129",
+    "title": "Therapists"
+  },
+  {
+    "soc_code": "29-1131",
+    "title": "Veterinarians"
+  },
+  {
+    "soc_code": "29-1141",
+    "title": "Registered Nurses"
+  },
+  {
+    "soc_code": "29-1151",
+    "title": "Nurse Anesthetists"
+  },
+  {
+    "soc_code": "29-1161",
+    "title": "Nurse Midwives"
+  },
+  {
+    "soc_code": "29-1171",
+    "title": "Nurse Practitioners"
+  },
+  {
+    "soc_code": "29-1181",
+    "title": "Audiologists"
+  },
+  {
+    "soc_code": "29-1211",
+    "title": "Anesthesiologists"
+  },
+  {
+    "soc_code": "29-1212",
+    "title": "Cardiologists"
+  },
+  {
+    "soc_code": "29-1213",
+    "title": "Dermatologists"
+  },
+  {
+    "soc_code": "29-1214",
+    "title": "Emergency Medicine Physicians"
+  },
+  {
+    "soc_code": "29-1215",
+    "title": "Family Medicine Physicians"
+  },
+  {
+    "soc_code": "29-1216",
+    "title": "General Internal Medicine Physicians"
+  },
+  {
+    "soc_code": "29-1217",
+    "title": "Neurologists"
+  },
+  {
+    "soc_code": "29-1218",
+    "title": "Obstetricians and Gynecologists"
+  },
+  {
+    "soc_code": "29-1221",
+    "title": "Pediatricians"
+  },
+  {
+    "soc_code": "29-1222",
+    "title": "Physicians"
+  },
+  {
+    "soc_code": "29-1223",
+    "title": "Psychiatrists"
+  },
+  {
+    "soc_code": "29-1224",
+    "title": "Radiologists"
+  },
+  {
+    "soc_code": "29-1229",
+    "title": "Physicians"
+  },
+  {
+    "soc_code": "29-1241",
+    "title": "Ophthalmologists"
+  },
+  {
+    "soc_code": "29-1242",
+    "title": "Orthopedic Surgeons"
+  },
+  {
+    "soc_code": "29-1243",
+    "title": "Pediatric Surgeons"
+  },
+  {
+    "soc_code": "29-1249",
+    "title": "Surgeons"
+  },
+  {
+    "soc_code": "29-1291",
+    "title": "Acupuncturists"
+  },
+  {
+    "soc_code": "29-1292",
+    "title": "Dental Hygienists"
+  },
+  {
+    "soc_code": "29-1299",
+    "title": "Healthcare Diagnosing or Treating Practitioners"
+  },
+  {
+    "soc_code": "29-2011",
+    "title": "Medical and Clinical Laboratory Technologists"
+  },
+  {
+    "soc_code": "29-2012",
+    "title": "Medical and Clinical Laboratory Technicians"
+  },
+  {
+    "soc_code": "29-2031",
+    "title": "Cardiovascular Technologists and Technicians"
+  },
+  {
+    "soc_code": "29-2032",
+    "title": "Diagnostic Medical Sonographers"
+  },
+  {
+    "soc_code": "29-2033",
+    "title": "Nuclear Medicine Technologists"
+  },
+  {
+    "soc_code": "29-2034",
+    "title": "Radiologic Technologists and Technicians"
+  },
+  {
+    "soc_code": "29-2035",
+    "title": "Magnetic Resonance Imaging Technologists"
+  },
+  {
+    "soc_code": "29-2036",
+    "title": "Medical Dosimetrists"
+  },
+  {
+    "soc_code": "29-2042",
+    "title": "Emergency Medical Technicians"
+  },
+  {
+    "soc_code": "29-2043",
+    "title": "Paramedics"
+  },
+  {
+    "soc_code": "29-2051",
+    "title": "Dietetic Technicians"
+  },
+  {
+    "soc_code": "29-2052",
+    "title": "Pharmacy Technicians"
+  },
+  {
+    "soc_code": "29-2053",
+    "title": "Psychiatric Technicians"
+  },
+  {
+    "soc_code": "29-2055",
+    "title": "Surgical Technologists"
+  },
+  {
+    "soc_code": "29-2056",
+    "title": "Veterinary Technologists and Technicians"
+  },
+  {
+    "soc_code": "29-2057",
+    "title": "Ophthalmic Medical Technicians"
+  },
+  {
+    "soc_code": "29-2061",
+    "title": "Licensed Practical and Licensed Vocational Nurses"
+  },
+  {
+    "soc_code": "29-2072",
+    "title": "Medical Records Specialists"
+  },
+  {
+    "soc_code": "29-2081",
+    "title": "Opticians"
+  },
+  {
+    "soc_code": "29-2091",
+    "title": "Orthotists and Prosthetists"
+  },
+  {
+    "soc_code": "29-2092",
+    "title": "Hearing Aid Specialists"
+  },
+  {
+    "soc_code": "29-2099",
+    "title": "Health Technologists and Technicians"
+  },
+  {
+    "soc_code": "29-9021",
+    "title": "Health Information Technologists and Medical Registrars"
+  },
+  {
+    "soc_code": "29-9091",
+    "title": "Athletic Trainers"
+  },
+  {
+    "soc_code": "29-9092",
+    "title": "Genetic Counselors"
+  },
+  {
+    "soc_code": "29-9093",
+    "title": "Surgical Assistants"
+  },
+  {
+    "soc_code": "29-9099",
+    "title": "Healthcare Practitioners and Technical Workers"
+  },
+  {
+    "soc_code": "31-1121",
+    "title": "Home Health Aides"
+  },
+  {
+    "soc_code": "31-1122",
+    "title": "Personal Care Aides"
+  },
+  {
+    "soc_code": "31-1131",
+    "title": "Nursing Assistants"
+  },
+  {
+    "soc_code": "31-1132",
+    "title": "Orderlies"
+  },
+  {
+    "soc_code": "31-1133",
+    "title": "Psychiatric Aides"
+  },
+  {
+    "soc_code": "31-2011",
+    "title": "Occupational Therapy Assistants"
+  },
+  {
+    "soc_code": "31-2012",
+    "title": "Occupational Therapy Aides"
+  },
+  {
+    "soc_code": "31-2021",
+    "title": "Physical Therapist Assistants"
+  },
+  {
+    "soc_code": "31-2022",
+    "title": "Physical Therapist Aides"
+  },
+  {
+    "soc_code": "31-9011",
+    "title": "Massage Therapists"
+  },
+  {
+    "soc_code": "31-9091",
+    "title": "Dental Assistants"
+  },
+  {
+    "soc_code": "31-9092",
+    "title": "Medical Assistants"
+  },
+  {
+    "soc_code": "31-9093",
+    "title": "Medical Equipment Preparers"
+  },
+  {
+    "soc_code": "31-9094",
+    "title": "Medical Transcriptionists"
+  },
+  {
+    "soc_code": "31-9095",
+    "title": "Pharmacy Aides"
+  },
+  {
+    "soc_code": "31-9096",
+    "title": "Veterinary Assistants and Laboratory Animal Caretakers"
+  },
+  {
+    "soc_code": "31-9097",
+    "title": "Phlebotomists"
+  },
+  {
+    "soc_code": "31-9099",
+    "title": "Healthcare Support Workers"
+  },
+  {
+    "soc_code": "33-1011",
+    "title": "First-Line Supervisors of Correctional Officers"
+  },
+  {
+    "soc_code": "33-1012",
+    "title": "First-Line Supervisors of Police and Detectives"
+  },
+  {
+    "soc_code": "33-1021",
+    "title": "First-Line Supervisors of Firefighting and Prevention Workers"
+  },
+  {
+    "soc_code": "33-1091",
+    "title": "First-Line Supervisors of Security Workers"
+  },
+  {
+    "soc_code": "33-1099",
+    "title": "First-Line Supervisors of Protective Service Workers"
+  },
+  {
+    "soc_code": "33-2011",
+    "title": "Firefighters"
+  },
+  {
+    "soc_code": "33-2021",
+    "title": "Fire Inspectors and Investigators"
+  },
+  {
+    "soc_code": "33-2022",
+    "title": "Forest Fire Inspectors and Prevention Specialists"
+  },
+  {
+    "soc_code": "33-3011",
+    "title": "Bailiffs"
+  },
+  {
+    "soc_code": "33-3012",
+    "title": "Correctional Officers and Jailers"
+  },
+  {
+    "soc_code": "33-3021",
+    "title": "Detectives and Criminal Investigators"
+  },
+  {
+    "soc_code": "33-3031",
+    "title": "Fish and Game Wardens"
+  },
+  {
+    "soc_code": "33-3041",
+    "title": "Parking Enforcement Workers"
+  },
+  {
+    "soc_code": "33-3051",
+    "title": "Police and Sheriff's Patrol Officers"
+  },
+  {
+    "soc_code": "33-3052",
+    "title": "Transit and Railroad Police"
+  },
+  {
+    "soc_code": "33-9011",
+    "title": "Animal Control Workers"
+  },
+  {
+    "soc_code": "33-9021",
+    "title": "Private Detectives and Investigators"
+  },
+  {
+    "soc_code": "33-9031",
+    "title": "Gambling Surveillance Officers and Gambling Investigators"
+  },
+  {
+    "soc_code": "33-9032",
+    "title": "Security Guards"
+  },
+  {
+    "soc_code": "33-9091",
+    "title": "Crossing Guards and Flaggers"
+  },
+  {
+    "soc_code": "33-9092",
+    "title": "Lifeguards"
+  },
+  {
+    "soc_code": "33-9093",
+    "title": "Transportation Security Screeners"
+  },
+  {
+    "soc_code": "33-9094",
+    "title": "School Bus Monitors"
+  },
+  {
+    "soc_code": "33-9099",
+    "title": "Protective Service Workers"
+  },
+  {
+    "soc_code": "35-1011",
+    "title": "Chefs and Head Cooks"
+  },
+  {
+    "soc_code": "35-1012",
+    "title": "First-Line Supervisors of Food Preparation and Serving Workers"
+  },
+  {
+    "soc_code": "35-2011",
+    "title": "Cooks"
+  },
+  {
+    "soc_code": "35-2012",
+    "title": "Cooks"
+  },
+  {
+    "soc_code": "35-2013",
+    "title": "Cooks"
+  },
+  {
+    "soc_code": "35-2014",
+    "title": "Cooks"
+  },
+  {
+    "soc_code": "35-2015",
+    "title": "Cooks"
+  },
+  {
+    "soc_code": "35-2019",
+    "title": "Cooks"
+  },
+  {
+    "soc_code": "35-2021",
+    "title": "Food Preparation Workers"
+  },
+  {
+    "soc_code": "35-3011",
+    "title": "Bartenders"
+  },
+  {
+    "soc_code": "35-3023",
+    "title": "Fast Food and Counter Workers"
+  },
+  {
+    "soc_code": "35-3031",
+    "title": "Waiters and Waitresses"
+  },
+  {
+    "soc_code": "35-3041",
+    "title": "Food Servers"
+  },
+  {
+    "soc_code": "35-9011",
+    "title": "Dining Room and Cafeteria Attendants and Bartender Helpers"
+  },
+  {
+    "soc_code": "35-9021",
+    "title": "Dishwashers"
+  },
+  {
+    "soc_code": "35-9031",
+    "title": "Hosts and Hostesses"
+  },
+  {
+    "soc_code": "35-9099",
+    "title": "Food Preparation and Serving Related Workers"
+  },
+  {
+    "soc_code": "37-1011",
+    "title": "First-Line Supervisors of Housekeeping and Janitorial Workers"
+  },
+  {
+    "soc_code": "37-1012",
+    "title": "First-Line Supervisors of Landscaping"
+  },
+  {
+    "soc_code": "37-2011",
+    "title": "Janitors and Cleaners"
+  },
+  {
+    "soc_code": "37-2012",
+    "title": "Maids and Housekeeping Cleaners"
+  },
+  {
+    "soc_code": "37-2019",
+    "title": "Building Cleaning Workers"
+  },
+  {
+    "soc_code": "37-2021",
+    "title": "Pest Control Workers"
+  },
+  {
+    "soc_code": "37-3011",
+    "title": "Landscaping and Groundskeeping Workers"
+  },
+  {
+    "soc_code": "37-3012",
+    "title": "Pesticide Handlers"
+  },
+  {
+    "soc_code": "37-3013",
+    "title": "Tree Trimmers and Pruners"
+  },
+  {
+    "soc_code": "37-3019",
+    "title": "Grounds Maintenance Workers"
+  },
+  {
+    "soc_code": "39-1013",
+    "title": "First-Line Supervisors of Gambling Services Workers"
+  },
+  {
+    "soc_code": "39-1014",
+    "title": "First-Line Supervisors of Entertainment and Recreation Workers"
+  },
+  {
+    "soc_code": "39-1022",
+    "title": "First-Line Supervisors of Personal Service Workers"
+  },
+  {
+    "soc_code": "39-2011",
+    "title": "Animal Trainers"
+  },
+  {
+    "soc_code": "39-2021",
+    "title": "Animal Caretakers"
+  },
+  {
+    "soc_code": "39-3011",
+    "title": "Gambling Dealers"
+  },
+  {
+    "soc_code": "39-3012",
+    "title": "Gambling and Sports Book Writers and Runners"
+  },
+  {
+    "soc_code": "39-3019",
+    "title": "Gambling Service Workers"
+  },
+  {
+    "soc_code": "39-3021",
+    "title": "Motion Picture Projectionists"
+  },
+  {
+    "soc_code": "39-3031",
+    "title": "Ushers"
+  },
+  {
+    "soc_code": "39-3091",
+    "title": "Amusement and Recreation Attendants"
+  },
+  {
+    "soc_code": "39-3092",
+    "title": "Costume Attendants"
+  },
+  {
+    "soc_code": "39-3093",
+    "title": "Locker Room"
+  },
+  {
+    "soc_code": "39-3099",
+    "title": "Entertainment Attendants and Related Workers"
+  },
+  {
+    "soc_code": "39-4011",
+    "title": "Embalmers"
+  },
+  {
+    "soc_code": "39-4012",
+    "title": "Crematory Operators"
+  },
+  {
+    "soc_code": "39-4021",
+    "title": "Funeral Attendants"
+  },
+  {
+    "soc_code": "39-4031",
+    "title": "Morticians"
+  },
+  {
+    "soc_code": "39-5011",
+    "title": "Barbers"
+  },
+  {
+    "soc_code": "39-5012",
+    "title": "Hairdressers"
+  },
+  {
+    "soc_code": "39-5091",
+    "title": "Makeup Artists"
+  },
+  {
+    "soc_code": "39-5092",
+    "title": "Manicurists and Pedicurists"
+  },
+  {
+    "soc_code": "39-5093",
+    "title": "Shampooers"
+  },
+  {
+    "soc_code": "39-5094",
+    "title": "Skincare Specialists"
+  },
+  {
+    "soc_code": "39-6011",
+    "title": "Baggage Porters and Bellhops"
+  },
+  {
+    "soc_code": "39-6012",
+    "title": "Concierges"
+  },
+  {
+    "soc_code": "39-7011",
+    "title": "Tour Guides and Escorts"
+  },
+  {
+    "soc_code": "39-7012",
+    "title": "Travel Guides"
+  },
+  {
+    "soc_code": "39-9011",
+    "title": "Childcare Workers"
+  },
+  {
+    "soc_code": "39-9031",
+    "title": "Exercise Trainers and Group Fitness Instructors"
+  },
+  {
+    "soc_code": "39-9032",
+    "title": "Recreation Workers"
+  },
+  {
+    "soc_code": "39-9041",
+    "title": "Residential Advisors"
+  },
+  {
+    "soc_code": "39-9099",
+    "title": "Personal Care and Service Workers"
+  },
+  {
+    "soc_code": "41-1011",
+    "title": "First-Line Supervisors of Retail Sales Workers"
+  },
+  {
+    "soc_code": "41-1012",
+    "title": "First-Line Supervisors of Non-Retail Sales Workers"
+  },
+  {
+    "soc_code": "41-2011",
+    "title": "Cashiers"
+  },
+  {
+    "soc_code": "41-2012",
+    "title": "Gambling Change Persons and Booth Cashiers"
+  },
+  {
+    "soc_code": "41-2021",
+    "title": "Counter and Rental Clerks"
+  },
+  {
+    "soc_code": "41-2022",
+    "title": "Parts Salespersons"
+  },
+  {
+    "soc_code": "41-2031",
+    "title": "Retail Salespersons"
+  },
+  {
+    "soc_code": "41-3011",
+    "title": "Advertising Sales Agents"
+  },
+  {
+    "soc_code": "41-3021",
+    "title": "Insurance Sales Agents"
+  },
+  {
+    "soc_code": "41-3031",
+    "title": "Securities"
+  },
+  {
+    "soc_code": "41-3041",
+    "title": "Travel Agents"
+  },
+  {
+    "soc_code": "41-3091",
+    "title": "Sales Representatives of Services"
+  },
+  {
+    "soc_code": "41-4011",
+    "title": "Sales Representatives"
+  },
+  {
+    "soc_code": "41-4012",
+    "title": "Sales Representatives"
+  },
+  {
+    "soc_code": "41-9011",
+    "title": "Demonstrators and Product Promoters"
+  },
+  {
+    "soc_code": "41-9012",
+    "title": "Models"
+  },
+  {
+    "soc_code": "41-9021",
+    "title": "Real Estate Brokers"
+  },
+  {
+    "soc_code": "41-9022",
+    "title": "Real Estate Sales Agents"
+  },
+  {
+    "soc_code": "41-9031",
+    "title": "Sales Engineers"
+  },
+  {
+    "soc_code": "41-9041",
+    "title": "Telemarketers"
+  },
+  {
+    "soc_code": "41-9091",
+    "title": "Door-to-Door Sales Workers"
+  },
+  {
+    "soc_code": "41-9099",
+    "title": "Sales and Related Workers"
+  },
+  {
+    "soc_code": "43-1011",
+    "title": "First-Line Supervisors of Office and Administrative Support Workers"
+  },
+  {
+    "soc_code": "43-2011",
+    "title": "Switchboard Operators"
+  },
+  {
+    "soc_code": "43-2021",
+    "title": "Telephone Operators"
+  },
+  {
+    "soc_code": "43-2099",
+    "title": "Communications Equipment Operators"
+  },
+  {
+    "soc_code": "43-3011",
+    "title": "Bill and Account Collectors"
+  },
+  {
+    "soc_code": "43-3021",
+    "title": "Billing and Posting Clerks"
+  },
+  {
+    "soc_code": "43-3031",
+    "title": "Bookkeeping"
+  },
+  {
+    "soc_code": "43-3041",
+    "title": "Gambling Cage Workers"
+  },
+  {
+    "soc_code": "43-3051",
+    "title": "Payroll and Timekeeping Clerks"
+  },
+  {
+    "soc_code": "43-3061",
+    "title": "Procurement Clerks"
+  },
+  {
+    "soc_code": "43-3071",
+    "title": "Tellers"
+  },
+  {
+    "soc_code": "43-3099",
+    "title": "Financial Clerks"
+  },
+  {
+    "soc_code": "43-4011",
+    "title": "Brokerage Clerks"
+  },
+  {
+    "soc_code": "43-4021",
+    "title": "Correspondence Clerks"
+  },
+  {
+    "soc_code": "43-4031",
+    "title": "Court"
+  },
+  {
+    "soc_code": "43-4041",
+    "title": "Credit Authorizers"
+  },
+  {
+    "soc_code": "43-4051",
+    "title": "Customer Service Representatives"
+  },
+  {
+    "soc_code": "43-4061",
+    "title": "Eligibility Interviewers"
+  },
+  {
+    "soc_code": "43-4071",
+    "title": "File Clerks"
+  },
+  {
+    "soc_code": "43-4081",
+    "title": "Hotel"
+  },
+  {
+    "soc_code": "43-4111",
+    "title": "Interviewers"
+  },
+  {
+    "soc_code": "43-4121",
+    "title": "Library Assistants"
+  },
+  {
+    "soc_code": "43-4131",
+    "title": "Loan Interviewers and Clerks"
+  },
+  {
+    "soc_code": "43-4141",
+    "title": "New Accounts Clerks"
+  },
+  {
+    "soc_code": "43-4151",
+    "title": "Order Clerks"
+  },
+  {
+    "soc_code": "43-4161",
+    "title": "Human Resources Assistants"
+  },
+  {
+    "soc_code": "43-4171",
+    "title": "Receptionists and Information Clerks"
+  },
+  {
+    "soc_code": "43-4181",
+    "title": "Reservation and Transportation Ticket Agents and Travel Clerks"
+  },
+  {
+    "soc_code": "43-4199",
+    "title": "Information and Record Clerks"
+  },
+  {
+    "soc_code": "43-5011",
+    "title": "Cargo and Freight Agents"
+  },
+  {
+    "soc_code": "43-5021",
+    "title": "Couriers and Messengers"
+  },
+  {
+    "soc_code": "43-5031",
+    "title": "Public Safety Telecommunicators"
+  },
+  {
+    "soc_code": "43-5032",
+    "title": "Dispatchers"
+  },
+  {
+    "soc_code": "43-5041",
+    "title": "Meter Readers"
+  },
+  {
+    "soc_code": "43-5051",
+    "title": "Postal Service Clerks"
+  },
+  {
+    "soc_code": "43-5052",
+    "title": "Postal Service Mail Carriers"
+  },
+  {
+    "soc_code": "43-5053",
+    "title": "Postal Service Mail Sorters"
+  },
+  {
+    "soc_code": "43-5061",
+    "title": "Production"
+  },
+  {
+    "soc_code": "43-5071",
+    "title": "Shipping"
+  },
+  {
+    "soc_code": "43-5111",
+    "title": "Weighers"
+  },
+  {
+    "soc_code": "43-6011",
+    "title": "Executive Secretaries and Executive Administrative Assistants"
+  },
+  {
+    "soc_code": "43-6012",
+    "title": "Legal Secretaries and Administrative Assistants"
+  },
+  {
+    "soc_code": "43-6013",
+    "title": "Medical Secretaries and Administrative Assistants"
+  },
+  {
+    "soc_code": "43-6014",
+    "title": "Secretaries and Administrative Assistants"
+  },
+  {
+    "soc_code": "43-9021",
+    "title": "Data Entry Keyers"
+  },
+  {
+    "soc_code": "43-9022",
+    "title": "Word Processors and Typists"
+  },
+  {
+    "soc_code": "43-9031",
+    "title": "Desktop Publishers"
+  },
+  {
+    "soc_code": "43-9041",
+    "title": "Insurance Claims and Policy Processing Clerks"
+  },
+  {
+    "soc_code": "43-9051",
+    "title": "Mail Clerks and Mail Machine Operators"
+  },
+  {
+    "soc_code": "43-9061",
+    "title": "Office Clerks"
+  },
+  {
+    "soc_code": "43-9071",
+    "title": "Office Machine Operators"
+  },
+  {
+    "soc_code": "43-9081",
+    "title": "Proofreaders and Copy Markers"
+  },
+  {
+    "soc_code": "43-9111",
+    "title": "Statistical Assistants"
+  },
+  {
+    "soc_code": "43-9199",
+    "title": "Office and Administrative Support Workers"
+  },
+  {
+    "soc_code": "45-1011",
+    "title": "First-Line Supervisors of Farming"
+  },
+  {
+    "soc_code": "45-2011",
+    "title": "Agricultural Inspectors"
+  },
+  {
+    "soc_code": "45-2021",
+    "title": "Animal Breeders"
+  },
+  {
+    "soc_code": "45-2041",
+    "title": "Graders and Sorters"
+  },
+  {
+    "soc_code": "45-2091",
+    "title": "Agricultural Equipment Operators"
+  },
+  {
+    "soc_code": "45-2092",
+    "title": "Farmworkers and Laborers"
+  },
+  {
+    "soc_code": "45-2093",
+    "title": "Farmworkers"
+  },
+  {
+    "soc_code": "45-2099",
+    "title": "Agricultural Workers"
+  },
+  {
+    "soc_code": "45-3031",
+    "title": "Fishing and Hunting Workers"
+  },
+  {
+    "soc_code": "45-4011",
+    "title": "Forest and Conservation Workers"
+  },
+  {
+    "soc_code": "45-4021",
+    "title": "Fallers"
+  },
+  {
+    "soc_code": "45-4022",
+    "title": "Logging Equipment Operators"
+  },
+  {
+    "soc_code": "45-4023",
+    "title": "Log Graders and Scalers"
+  },
+  {
+    "soc_code": "45-4029",
+    "title": "Logging Workers"
+  },
+  {
+    "soc_code": "47-1011",
+    "title": "First-Line Supervisors of Construction Trades and Extraction Workers"
+  },
+  {
+    "soc_code": "47-2011",
+    "title": "Boilermakers"
+  },
+  {
+    "soc_code": "47-2021",
+    "title": "Brickmasons and Blockmasons"
+  },
+  {
+    "soc_code": "47-2022",
+    "title": "Stonemasons"
+  },
+  {
+    "soc_code": "47-2031",
+    "title": "Carpenters"
+  },
+  {
+    "soc_code": "47-2041",
+    "title": "Carpet Installers"
+  },
+  {
+    "soc_code": "47-2042",
+    "title": "Floor Layers"
+  },
+  {
+    "soc_code": "47-2043",
+    "title": "Floor Sanders and Finishers"
+  },
+  {
+    "soc_code": "47-2044",
+    "title": "Tile and Stone Setters"
+  },
+  {
+    "soc_code": "47-2051",
+    "title": "Cement Masons and Concrete Finishers"
+  },
+  {
+    "soc_code": "47-2053",
+    "title": "Terrazzo Workers and Finishers"
+  },
+  {
+    "soc_code": "47-2061",
+    "title": "Construction Laborers"
+  },
+  {
+    "soc_code": "47-2071",
+    "title": "Paving"
+  },
+  {
+    "soc_code": "47-2072",
+    "title": "Pile Driver Operators"
+  },
+  {
+    "soc_code": "47-2073",
+    "title": "Operating Engineers and Other Construction Equipment Operators"
+  },
+  {
+    "soc_code": "47-2081",
+    "title": "Drywall and Ceiling Tile Installers"
+  },
+  {
+    "soc_code": "47-2082",
+    "title": "Tapers"
+  },
+  {
+    "soc_code": "47-2111",
+    "title": "Electricians"
+  },
+  {
+    "soc_code": "47-2121",
+    "title": "Glaziers"
+  },
+  {
+    "soc_code": "47-2131",
+    "title": "Insulation Workers"
+  },
+  {
+    "soc_code": "47-2132",
+    "title": "Insulation Workers"
+  },
+  {
+    "soc_code": "47-2141",
+    "title": "Painters"
+  },
+  {
+    "soc_code": "47-2142",
+    "title": "Paperhangers"
+  },
+  {
+    "soc_code": "47-2151",
+    "title": "Pipelayers"
+  },
+  {
+    "soc_code": "47-2152",
+    "title": "Plumbers"
+  },
+  {
+    "soc_code": "47-2161",
+    "title": "Plasterers and Stucco Masons"
+  },
+  {
+    "soc_code": "47-2171",
+    "title": "Reinforcing Iron and Rebar Workers"
+  },
+  {
+    "soc_code": "47-2181",
+    "title": "Roofers"
+  },
+  {
+    "soc_code": "47-2211",
+    "title": "Sheet Metal Workers"
+  },
+  {
+    "soc_code": "47-2221",
+    "title": "Structural Iron and Steel Workers"
+  },
+  {
+    "soc_code": "47-2231",
+    "title": "Solar Photovoltaic Installers"
+  },
+  {
+    "soc_code": "47-3011",
+    "title": "Helpers--Brickmasons"
+  },
+  {
+    "soc_code": "47-3012",
+    "title": "Helpers--Carpenters"
+  },
+  {
+    "soc_code": "47-3013",
+    "title": "Helpers--Electricians"
+  },
+  {
+    "soc_code": "47-3014",
+    "title": "Helpers--Painters"
+  },
+  {
+    "soc_code": "47-3015",
+    "title": "Helpers--Pipelayers"
+  },
+  {
+    "soc_code": "47-3016",
+    "title": "Helpers--Roofers"
+  },
+  {
+    "soc_code": "47-3019",
+    "title": "Helpers"
+  },
+  {
+    "soc_code": "47-4011",
+    "title": "Construction and Building Inspectors"
+  },
+  {
+    "soc_code": "47-4021",
+    "title": "Elevator and Escalator Installers and Repairers"
+  },
+  {
+    "soc_code": "47-4031",
+    "title": "Fence Erectors"
+  },
+  {
+    "soc_code": "47-4041",
+    "title": "Hazardous Materials Removal Workers"
+  },
+  {
+    "soc_code": "47-4051",
+    "title": "Highway Maintenance Workers"
+  },
+  {
+    "soc_code": "47-4061",
+    "title": "Rail-Track Laying and Maintenance Equipment Operators"
+  },
+  {
+    "soc_code": "47-4071",
+    "title": "Septic Tank Servicers and Sewer Pipe Cleaners"
+  },
+  {
+    "soc_code": "47-4091",
+    "title": "Segmental Pavers"
+  },
+  {
+    "soc_code": "47-4099",
+    "title": "Construction and Related Workers"
+  },
+  {
+    "soc_code": "47-5011",
+    "title": "Derrick Operators"
+  },
+  {
+    "soc_code": "47-5012",
+    "title": "Rotary Drill Operators"
+  },
+  {
+    "soc_code": "47-5013",
+    "title": "Service Unit Operators"
+  },
+  {
+    "soc_code": "47-5022",
+    "title": "Excavating and Loading Machine and Dragline Operators"
+  },
+  {
+    "soc_code": "47-5023",
+    "title": "Earth Drillers"
+  },
+  {
+    "soc_code": "47-5032",
+    "title": "Explosives Workers"
+  },
+  {
+    "soc_code": "47-5041",
+    "title": "Continuous Mining Machine Operators"
+  },
+  {
+    "soc_code": "47-5043",
+    "title": "Roof Bolters"
+  },
+  {
+    "soc_code": "47-5044",
+    "title": "Loading and Moving Machine Operators"
+  },
+  {
+    "soc_code": "47-5049",
+    "title": "Underground Mining Machine Operators"
+  },
+  {
+    "soc_code": "47-5051",
+    "title": "Rock Splitters"
+  },
+  {
+    "soc_code": "47-5071",
+    "title": "Roustabouts"
+  },
+  {
+    "soc_code": "47-5081",
+    "title": "Helpers--Extraction Workers"
+  },
+  {
+    "soc_code": "47-5099",
+    "title": "Extraction Workers"
+  },
+  {
+    "soc_code": "49-1011",
+    "title": "First-Line Supervisors of Mechanics"
+  },
+  {
+    "soc_code": "49-2011",
+    "title": "Computer"
+  },
+  {
+    "soc_code": "49-2021",
+    "title": "Radio"
+  },
+  {
+    "soc_code": "49-2022",
+    "title": "Telecommunications Equipment Installers and Repairers"
+  },
+  {
+    "soc_code": "49-2091",
+    "title": "Avionics Technicians"
+  },
+  {
+    "soc_code": "49-2092",
+    "title": "Electric Motor"
+  },
+  {
+    "soc_code": "49-2093",
+    "title": "Electrical and Electronics Installers and Repairers"
+  },
+  {
+    "soc_code": "49-2094",
+    "title": "Electrical and Electronics Repairers"
+  },
+  {
+    "soc_code": "49-2095",
+    "title": "Electrical and Electronics Repairers"
+  },
+  {
+    "soc_code": "49-2096",
+    "title": "Electronic Equipment Installers and Repairers"
+  },
+  {
+    "soc_code": "49-2097",
+    "title": "Audiovisual Equipment Installers and Repairers"
+  },
+  {
+    "soc_code": "49-2098",
+    "title": "Security and Fire Alarm Systems Installers"
+  },
+  {
+    "soc_code": "49-3011",
+    "title": "Aircraft Mechanics and Service Technicians"
+  },
+  {
+    "soc_code": "49-3021",
+    "title": "Automotive Body and Related Repairers"
+  },
+  {
+    "soc_code": "49-3022",
+    "title": "Automotive Glass Installers and Repairers"
+  },
+  {
+    "soc_code": "49-3023",
+    "title": "Automotive Service Technicians and Mechanics"
+  },
+  {
+    "soc_code": "49-3031",
+    "title": "Bus and Truck Mechanics and Diesel Engine Specialists"
+  },
+  {
+    "soc_code": "49-3041",
+    "title": "Farm Equipment Mechanics and Service Technicians"
+  },
+  {
+    "soc_code": "49-3042",
+    "title": "Mobile Heavy Equipment Mechanics"
+  },
+  {
+    "soc_code": "49-3043",
+    "title": "Rail Car Repairers"
+  },
+  {
+    "soc_code": "49-3051",
+    "title": "Motorboat Mechanics and Service Technicians"
+  },
+  {
+    "soc_code": "49-3052",
+    "title": "Motorcycle Mechanics"
+  },
+  {
+    "soc_code": "49-3053",
+    "title": "Outdoor Power Equipment and Other Small Engine Mechanics"
+  },
+  {
+    "soc_code": "49-3091",
+    "title": "Bicycle Repairers"
+  },
+  {
+    "soc_code": "49-3092",
+    "title": "Recreational Vehicle Service Technicians"
+  },
+  {
+    "soc_code": "49-3093",
+    "title": "Tire Repairers and Changers"
+  },
+  {
+    "soc_code": "49-9011",
+    "title": "Mechanical Door Repairers"
+  },
+  {
+    "soc_code": "49-9012",
+    "title": "Control and Valve Installers and Repairers"
+  },
+  {
+    "soc_code": "49-9021",
+    "title": "Heating"
+  },
+  {
+    "soc_code": "49-9031",
+    "title": "Home Appliance Repairers"
+  },
+  {
+    "soc_code": "49-9041",
+    "title": "Industrial Machinery Mechanics"
+  },
+  {
+    "soc_code": "49-9043",
+    "title": "Maintenance Workers"
+  },
+  {
+    "soc_code": "49-9044",
+    "title": "Millwrights"
+  },
+  {
+    "soc_code": "49-9045",
+    "title": "Refractory Materials Repairers"
+  },
+  {
+    "soc_code": "49-9051",
+    "title": "Electrical Power-Line Installers and Repairers"
+  },
+  {
+    "soc_code": "49-9052",
+    "title": "Telecommunications Line Installers and Repairers"
+  },
+  {
+    "soc_code": "49-9061",
+    "title": "Camera and Photographic Equipment Repairers"
+  },
+  {
+    "soc_code": "49-9062",
+    "title": "Medical Equipment Repairers"
+  },
+  {
+    "soc_code": "49-9063",
+    "title": "Musical Instrument Repairers and Tuners"
+  },
+  {
+    "soc_code": "49-9064",
+    "title": "Watch and Clock Repairers"
+  },
+  {
+    "soc_code": "49-9069",
+    "title": "Precision Instrument and Equipment Repairers"
+  },
+  {
+    "soc_code": "49-9071",
+    "title": "Maintenance and Repair Workers"
+  },
+  {
+    "soc_code": "49-9081",
+    "title": "Wind Turbine Service Technicians"
+  },
+  {
+    "soc_code": "49-9091",
+    "title": "Coin"
+  },
+  {
+    "soc_code": "49-9092",
+    "title": "Commercial Divers"
+  },
+  {
+    "soc_code": "49-9094",
+    "title": "Locksmiths and Safe Repairers"
+  },
+  {
+    "soc_code": "49-9095",
+    "title": "Manufactured Building and Mobile Home Installers"
+  },
+  {
+    "soc_code": "49-9096",
+    "title": "Riggers"
+  },
+  {
+    "soc_code": "49-9097",
+    "title": "Signal and Track Switch Repairers"
+  },
+  {
+    "soc_code": "49-9098",
+    "title": "Helpers--Installation"
+  },
+  {
+    "soc_code": "49-9099",
+    "title": "Installation"
+  },
+  {
+    "soc_code": "51-1011",
+    "title": "First-Line Supervisors of Production and Operating Workers"
+  },
+  {
+    "soc_code": "51-2011",
+    "title": "Aircraft Structure"
+  },
+  {
+    "soc_code": "51-2021",
+    "title": "Coil Winders"
+  },
+  {
+    "soc_code": "51-2022",
+    "title": "Electrical and Electronic Equipment Assemblers"
+  },
+  {
+    "soc_code": "51-2023",
+    "title": "Electromechanical Equipment Assemblers"
+  },
+  {
+    "soc_code": "51-2031",
+    "title": "Engine and Other Machine Assemblers"
+  },
+  {
+    "soc_code": "51-2041",
+    "title": "Structural Metal Fabricators and Fitters"
+  },
+  {
+    "soc_code": "51-2051",
+    "title": "Fiberglass Laminators and Fabricators"
+  },
+  {
+    "soc_code": "51-2061",
+    "title": "Timing Device Assemblers and Adjusters"
+  },
+  {
+    "soc_code": "51-2092",
+    "title": "Team Assemblers"
+  },
+  {
+    "soc_code": "51-2099",
+    "title": "Assemblers and Fabricators"
+  },
+  {
+    "soc_code": "51-3011",
+    "title": "Bakers"
+  },
+  {
+    "soc_code": "51-3021",
+    "title": "Butchers and Meat Cutters"
+  },
+  {
+    "soc_code": "51-3022",
+    "title": "Meat"
+  },
+  {
+    "soc_code": "51-3023",
+    "title": "Slaughterers and Meat Packers"
+  },
+  {
+    "soc_code": "51-3091",
+    "title": "Food and Tobacco Roasting"
+  },
+  {
+    "soc_code": "51-3092",
+    "title": "Food Batchmakers"
+  },
+  {
+    "soc_code": "51-3093",
+    "title": "Food Cooking Machine Operators and Tenders"
+  },
+  {
+    "soc_code": "51-3099",
+    "title": "Food Processing Workers"
+  },
+  {
+    "soc_code": "51-4021",
+    "title": "Extruding and Drawing Machine Setters"
+  },
+  {
+    "soc_code": "51-4022",
+    "title": "Forging Machine Setters"
+  },
+  {
+    "soc_code": "51-4023",
+    "title": "Rolling Machine Setters"
+  },
+  {
+    "soc_code": "51-4031",
+    "title": "Cutting"
+  },
+  {
+    "soc_code": "51-4032",
+    "title": "Drilling and Boring Machine Tool Setters"
+  },
+  {
+    "soc_code": "51-4033",
+    "title": "Grinding"
+  },
+  {
+    "soc_code": "51-4034",
+    "title": "Lathe and Turning Machine Tool Setters"
+  },
+  {
+    "soc_code": "51-4035",
+    "title": "Milling and Planing Machine Setters"
+  },
+  {
+    "soc_code": "51-4041",
+    "title": "Machinists"
+  },
+  {
+    "soc_code": "51-4051",
+    "title": "Metal-Refining Furnace Operators and Tenders"
+  },
+  {
+    "soc_code": "51-4052",
+    "title": "Pourers and Casters"
+  },
+  {
+    "soc_code": "51-4061",
+    "title": "Model Makers"
+  },
+  {
+    "soc_code": "51-4062",
+    "title": "Patternmakers"
+  },
+  {
+    "soc_code": "51-4071",
+    "title": "Foundry Mold and Coremakers"
+  },
+  {
+    "soc_code": "51-4072",
+    "title": "Molding"
+  },
+  {
+    "soc_code": "51-4081",
+    "title": "Multiple Machine Tool Setters"
+  },
+  {
+    "soc_code": "51-4111",
+    "title": "Tool and Die Makers"
+  },
+  {
+    "soc_code": "51-4121",
+    "title": "Welders"
+  },
+  {
+    "soc_code": "51-4122",
+    "title": "Welding"
+  },
+  {
+    "soc_code": "51-4191",
+    "title": "Heat Treating Equipment Setters"
+  },
+  {
+    "soc_code": "51-4192",
+    "title": "Layout Workers"
+  },
+  {
+    "soc_code": "51-4193",
+    "title": "Plating Machine Setters"
+  },
+  {
+    "soc_code": "51-4194",
+    "title": "Tool Grinders"
+  },
+  {
+    "soc_code": "51-4199",
+    "title": "Metal Workers and Plastic Workers"
+  },
+  {
+    "soc_code": "51-5111",
+    "title": "Prepress Technicians and Workers"
+  },
+  {
+    "soc_code": "51-5112",
+    "title": "Printing Press Operators"
+  },
+  {
+    "soc_code": "51-5113",
+    "title": "Print Binding and Finishing Workers"
+  },
+  {
+    "soc_code": "51-6011",
+    "title": "Laundry and Dry-Cleaning Workers"
+  },
+  {
+    "soc_code": "51-6021",
+    "title": "Pressers"
+  },
+  {
+    "soc_code": "51-6031",
+    "title": "Sewing Machine Operators"
+  },
+  {
+    "soc_code": "51-6041",
+    "title": "Shoe and Leather Workers and Repairers"
+  },
+  {
+    "soc_code": "51-6042",
+    "title": "Shoe Machine Operators and Tenders"
+  },
+  {
+    "soc_code": "51-6051",
+    "title": "Sewers"
+  },
+  {
+    "soc_code": "51-6052",
+    "title": "Tailors"
+  },
+  {
+    "soc_code": "51-6061",
+    "title": "Textile Bleaching and Dyeing Machine Operators and Tenders"
+  },
+  {
+    "soc_code": "51-6062",
+    "title": "Textile Cutting Machine Setters"
+  },
+  {
+    "soc_code": "51-6063",
+    "title": "Textile Knitting and Weaving Machine Setters"
+  },
+  {
+    "soc_code": "51-6064",
+    "title": "Textile Winding"
+  },
+  {
+    "soc_code": "51-6091",
+    "title": "Extruding and Forming Machine Setters"
+  },
+  {
+    "soc_code": "51-6092",
+    "title": "Fabric and Apparel Patternmakers"
+  },
+  {
+    "soc_code": "51-6093",
+    "title": "Upholsterers"
+  },
+  {
+    "soc_code": "51-6099",
+    "title": "Textile"
+  },
+  {
+    "soc_code": "51-7011",
+    "title": "Cabinetmakers and Bench Carpenters"
+  },
+  {
+    "soc_code": "51-7021",
+    "title": "Furniture Finishers"
+  },
+  {
+    "soc_code": "51-7031",
+    "title": "Model Makers"
+  },
+  {
+    "soc_code": "51-7032",
+    "title": "Patternmakers"
+  },
+  {
+    "soc_code": "51-7041",
+    "title": "Sawing Machine Setters"
+  },
+  {
+    "soc_code": "51-7042",
+    "title": "Woodworking Machine Setters"
+  },
+  {
+    "soc_code": "51-7099",
+    "title": "Woodworkers"
+  },
+  {
+    "soc_code": "51-8011",
+    "title": "Nuclear Power Reactor Operators"
+  },
+  {
+    "soc_code": "51-8012",
+    "title": "Power Distributors and Dispatchers"
+  },
+  {
+    "soc_code": "51-8013",
+    "title": "Power Plant Operators"
+  },
+  {
+    "soc_code": "51-8021",
+    "title": "Stationary Engineers and Boiler Operators"
+  },
+  {
+    "soc_code": "51-8031",
+    "title": "Water and Wastewater Treatment Plant and System Operators"
+  },
+  {
+    "soc_code": "51-8091",
+    "title": "Chemical Plant and System Operators"
+  },
+  {
+    "soc_code": "51-8092",
+    "title": "Gas Plant Operators"
+  },
+  {
+    "soc_code": "51-8093",
+    "title": "Petroleum Pump System Operators"
+  },
+  {
+    "soc_code": "51-8099",
+    "title": "Plant and System Operators"
+  },
+  {
+    "soc_code": "51-9011",
+    "title": "Chemical Equipment Operators and Tenders"
+  },
+  {
+    "soc_code": "51-9012",
+    "title": "Separating"
+  },
+  {
+    "soc_code": "51-9021",
+    "title": "Crushing"
+  },
+  {
+    "soc_code": "51-9022",
+    "title": "Grinding and Polishing Workers"
+  },
+  {
+    "soc_code": "51-9023",
+    "title": "Mixing and Blending Machine Setters"
+  },
+  {
+    "soc_code": "51-9031",
+    "title": "Cutters and Trimmers"
+  },
+  {
+    "soc_code": "51-9032",
+    "title": "Cutting and Slicing Machine Setters"
+  },
+  {
+    "soc_code": "51-9041",
+    "title": "Extruding"
+  },
+  {
+    "soc_code": "51-9051",
+    "title": "Furnace"
+  },
+  {
+    "soc_code": "51-9061",
+    "title": "Inspectors"
+  },
+  {
+    "soc_code": "51-9071",
+    "title": "Jewelers and Precious Stone and Metal Workers"
+  },
+  {
+    "soc_code": "51-9081",
+    "title": "Dental Laboratory Technicians"
+  },
+  {
+    "soc_code": "51-9082",
+    "title": "Medical Appliance Technicians"
+  },
+  {
+    "soc_code": "51-9083",
+    "title": "Ophthalmic Laboratory Technicians"
+  },
+  {
+    "soc_code": "51-9111",
+    "title": "Packaging and Filling Machine Operators and Tenders"
+  },
+  {
+    "soc_code": "51-9123",
+    "title": "Painting"
+  },
+  {
+    "soc_code": "51-9124",
+    "title": "Coating"
+  },
+  {
+    "soc_code": "51-9141",
+    "title": "Semiconductor Processing Technicians"
+  },
+  {
+    "soc_code": "51-9151",
+    "title": "Photographic Process Workers and Processing Machine Operators"
+  },
+  {
+    "soc_code": "51-9161",
+    "title": "Computer Numerically Controlled Tool Operators"
+  },
+  {
+    "soc_code": "51-9162",
+    "title": "Computer Numerically Controlled Tool Programmers"
+  },
+  {
+    "soc_code": "51-9191",
+    "title": "Adhesive Bonding Machine Operators and Tenders"
+  },
+  {
+    "soc_code": "51-9192",
+    "title": "Cleaning"
+  },
+  {
+    "soc_code": "51-9193",
+    "title": "Cooling and Freezing Equipment Operators and Tenders"
+  },
+  {
+    "soc_code": "51-9194",
+    "title": "Etchers and Engravers"
+  },
+  {
+    "soc_code": "51-9195",
+    "title": "Molders"
+  },
+  {
+    "soc_code": "51-9196",
+    "title": "Paper Goods Machine Setters"
+  },
+  {
+    "soc_code": "51-9197",
+    "title": "Tire Builders"
+  },
+  {
+    "soc_code": "51-9198",
+    "title": "Helpers--Production Workers"
+  },
+  {
+    "soc_code": "51-9199",
+    "title": "Production Workers"
+  },
+  {
+    "soc_code": "53-1041",
+    "title": "Aircraft Cargo Handling Supervisors"
+  },
+  {
+    "soc_code": "53-1042",
+    "title": "First-Line Supervisors of Helpers"
+  },
+  {
+    "soc_code": "53-1043",
+    "title": "First-Line Supervisors of Material-Moving Machine and Vehicle Operators"
+  },
+  {
+    "soc_code": "53-1044",
+    "title": "First-Line Supervisors of Passenger Attendants"
+  },
+  {
+    "soc_code": "53-1049",
+    "title": "First-Line Supervisors of Transportation Workers"
+  },
+  {
+    "soc_code": "53-2011",
+    "title": "Airline Pilots"
+  },
+  {
+    "soc_code": "53-2012",
+    "title": "Commercial Pilots"
+  },
+  {
+    "soc_code": "53-2021",
+    "title": "Air Traffic Controllers"
+  },
+  {
+    "soc_code": "53-2022",
+    "title": "Airfield Operations Specialists"
+  },
+  {
+    "soc_code": "53-2031",
+    "title": "Flight Attendants"
+  },
+  {
+    "soc_code": "53-3011",
+    "title": "Ambulance Drivers and Attendants"
+  },
+  {
+    "soc_code": "53-3031",
+    "title": "Driver/Sales Workers"
+  },
+  {
+    "soc_code": "53-3032",
+    "title": "Heavy and Tractor-Trailer Truck Drivers"
+  },
+  {
+    "soc_code": "53-3033",
+    "title": "Light Truck Drivers"
+  },
+  {
+    "soc_code": "53-3051",
+    "title": "Bus Drivers"
+  },
+  {
+    "soc_code": "53-3052",
+    "title": "Bus Drivers"
+  },
+  {
+    "soc_code": "53-3053",
+    "title": "Shuttle Drivers and Chauffeurs"
+  },
+  {
+    "soc_code": "53-3054",
+    "title": "Taxi Drivers"
+  },
+  {
+    "soc_code": "53-3099",
+    "title": "Motor Vehicle Operators"
+  },
+  {
+    "soc_code": "53-4011",
+    "title": "Locomotive Engineers"
+  },
+  {
+    "soc_code": "53-4013",
+    "title": "Rail Yard Engineers"
+  },
+  {
+    "soc_code": "53-4022",
+    "title": "Railroad Brake"
+  },
+  {
+    "soc_code": "53-4031",
+    "title": "Railroad Conductors and Yardmasters"
+  },
+  {
+    "soc_code": "53-4041",
+    "title": "Subway and Streetcar Operators"
+  },
+  {
+    "soc_code": "53-4099",
+    "title": "Rail Transportation Workers"
+  },
+  {
+    "soc_code": "53-5011",
+    "title": "Sailors and Marine Oilers"
+  },
+  {
+    "soc_code": "53-5021",
+    "title": "Captains"
+  },
+  {
+    "soc_code": "53-5022",
+    "title": "Motorboat Operators"
+  },
+  {
+    "soc_code": "53-5031",
+    "title": "Ship Engineers"
+  },
+  {
+    "soc_code": "53-6011",
+    "title": "Bridge and Lock Tenders"
+  },
+  {
+    "soc_code": "53-6021",
+    "title": "Parking Attendants"
+  },
+  {
+    "soc_code": "53-6031",
+    "title": "Automotive and Watercraft Service Attendants"
+  },
+  {
+    "soc_code": "53-6032",
+    "title": "Aircraft Service Attendants"
+  },
+  {
+    "soc_code": "53-6041",
+    "title": "Traffic Technicians"
+  },
+  {
+    "soc_code": "53-6051",
+    "title": "Transportation Inspectors"
+  },
+  {
+    "soc_code": "53-6061",
+    "title": "Passenger Attendants"
+  },
+  {
+    "soc_code": "53-6099",
+    "title": "Transportation Workers"
+  },
+  {
+    "soc_code": "53-7011",
+    "title": "Conveyor Operators and Tenders"
+  },
+  {
+    "soc_code": "53-7021",
+    "title": "Crane and Tower Operators"
+  },
+  {
+    "soc_code": "53-7031",
+    "title": "Dredge Operators"
+  },
+  {
+    "soc_code": "53-7041",
+    "title": "Hoist and Winch Operators"
+  },
+  {
+    "soc_code": "53-7051",
+    "title": "Industrial Truck and Tractor Operators"
+  },
+  {
+    "soc_code": "53-7061",
+    "title": "Cleaners of Vehicles and Equipment"
+  },
+  {
+    "soc_code": "53-7062",
+    "title": "Laborers and Freight"
+  },
+  {
+    "soc_code": "53-7063",
+    "title": "Machine Feeders and Offbearers"
+  },
+  {
+    "soc_code": "53-7064",
+    "title": "Packers and Packagers"
+  },
+  {
+    "soc_code": "53-7065",
+    "title": "Stockers and Order Fillers"
+  },
+  {
+    "soc_code": "53-7071",
+    "title": "Gas Compressor and Gas Pumping Station Operators"
+  },
+  {
+    "soc_code": "53-7072",
+    "title": "Pump Operators"
+  },
+  {
+    "soc_code": "53-7073",
+    "title": "Wellhead Pumpers"
+  },
+  {
+    "soc_code": "53-7081",
+    "title": "Refuse and Recyclable Material Collectors"
+  },
+  {
+    "soc_code": "53-7121",
+    "title": "Tank Car"
+  },
+  {
+    "soc_code": "53-7199",
+    "title": "Material Moving Workers"
+  }
+]
