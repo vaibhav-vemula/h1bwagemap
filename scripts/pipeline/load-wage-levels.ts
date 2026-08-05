@@ -1,5 +1,5 @@
 /**
- * Downloads the OFLC Prevailing Wage / OES data for wage year 2025-2026,
+ * Downloads the OFLC Prevailing Wage / OES data for wage year 2026-2027,
  * parses ALC_Export.csv (primary, area+SOC level thresholds) with
  * EDC_Export.csv merged in as a fallback for the ~1.3% of area+SOC
  * combinations with no ALC-level determination, and loads:
@@ -14,8 +14,8 @@ import { loadCountyFipsCrosswalk, lookupFips } from "./lib/county-fips";
 import { batch, createPipelinePool } from "./lib/db";
 
 const WAGE_DATA_URL =
-  "https://flag.dol.gov/sites/default/files/wages/OFLC_Wages_2025-26.zip";
-const WAGE_YEAR = "2025-2026";
+  "https://flag.dol.gov/sites/default/files/wages/OFLC_Wages_2026-27.zip";
+const WAGE_YEAR = "2026-2027";
 const HOURS_PER_YEAR = 2080;
 
 interface WageRow {

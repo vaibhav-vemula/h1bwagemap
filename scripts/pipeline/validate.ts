@@ -16,9 +16,14 @@ interface Check {
 
 const checks: Check[] = [
   {
-    name: "area_wage_levels row count is in the expected range (440K-460K)",
+    // area_wage_levels retains prior wage years alongside the current one
+    // (queries.ts filters by wage_year), so this must scope to the current
+    // year rather than counting the whole table.
+    name: "area_wage_levels row count for the current wage year is in the expected range (440K-460K)",
     run: async (pool) => {
-      const { rows } = await pool.query("select count(*)::int as n from area_wage_levels");
+      const { rows } = await pool.query(
+        "select count(*)::int as n from area_wage_levels where wage_year = '2026-2027'",
+      );
       const n = rows[0].n;
       return { pass: n >= 440_000 && n <= 460_000, detail: `count=${n}` };
     },
@@ -45,7 +50,7 @@ const checks: Check[] = [
     name: "wage_levels view resolves for a known county (San Francisco, CA)",
     run: async (pool) => {
       const { rows } = await pool.query(
-        "select level1_wage, level4_wage from wage_levels where county_fips = '06075' and soc_code = '15-1252' and wage_year = '2025-2026'",
+        "select level1_wage, level4_wage from wage_levels where county_fips = '06075' and soc_code = '15-1252' and wage_year = '2026-2027'",
       );
       const row = rows[0];
       const pass = !!row && row.level1_wage > 100_000 && row.level4_wage > row.level1_wage;
@@ -53,11 +58,14 @@ const checks: Check[] = [
     },
   },
   {
-    name: "lca_filings row count is in a plausible range for one FY of H-1B-only filings (400K-700K)",
+    // DOL publishes LCA disclosure data quarterly within a fiscal year; until
+    // all 4 FY2026 quarters are out, this only reflects however many have
+    // been loaded so far (see load-lca-filings.ts), hence the wide range.
+    name: "lca_filings row count is in a plausible range for 1-4 quarters of H-1B-only filings (50K-700K)",
     run: async (pool) => {
-      const { rows } = await pool.query("select count(*)::int as n from lca_filings where filing_year = 'FY2025'");
+      const { rows } = await pool.query("select count(*)::int as n from lca_filings where filing_year = 'FY2026'");
       const n = rows[0].n;
-      return { pass: n >= 400_000 && n <= 700_000, detail: `count=${n}` };
+      return { pass: n >= 50_000 && n <= 700_000, detail: `count=${n}` };
     },
   },
   {
@@ -73,7 +81,7 @@ const checks: Check[] = [
     name: "lca_filings worksite_county_fips is resolved for at least 95% of rows",
     run: async (pool) => {
       const { rows } = await pool.query(
-        "select count(*)::int as total, count(*) filter (where worksite_county_fips is not null)::int as resolved from lca_filings where filing_year = 'FY2025'",
+        "select count(*)::int as total, count(*) filter (where worksite_county_fips is not null)::int as resolved from lca_filings where filing_year = 'FY2026'",
       );
       const { total, resolved } = rows[0];
       const rate = resolved / total;

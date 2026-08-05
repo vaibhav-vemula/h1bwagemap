@@ -10,7 +10,7 @@ import { writeFileSync } from "node:fs";
 import AdmZip from "adm-zip";
 
 const WAGE_DATA_URL =
-  "https://flag.dol.gov/sites/default/files/wages/OFLC_Wages_2025-26.zip";
+  "https://flag.dol.gov/sites/default/files/wages/OFLC_Wages_2026-27.zip";
 const OUTPUT_PATH = "src/data/soc-codes.json";
 
 async function main() {

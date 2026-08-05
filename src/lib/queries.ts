@@ -1,8 +1,8 @@
 import { createClient } from "./supabase/server";
 import type { WageLevelRow } from "./types";
 
-export const WAGE_YEAR = "2025-2026";
-export const LCA_FILING_YEAR = "FY2025";
+export const WAGE_YEAR = "2026-2027";
+export const LCA_FILING_YEAR = "FY2026";
 
 // Supabase/PostgREST caps a single request at 1000 rows by default; both
 // queries below can return more than that (wage_levels: ~3,200 counties per

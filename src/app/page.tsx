@@ -87,7 +87,7 @@ export default function Home() {
             <h1 className="font-[family-name:var(--font-display)] text-3xl font-semibold italic tracking-tight text-text">
               H1B Wage Level Explorer
             </h1>
-            <span className="hidden font-mono text-xs text-text-faint sm:inline">WY 2025–26</span>
+            <span className="hidden font-mono text-xs text-text-faint sm:inline">WY 2026–27</span>
           </div>
           <p className="mt-1 text-sm text-text-muted">
             Official OFLC / Department of Labor prevailing wage data — see where a salary lands, what it takes to

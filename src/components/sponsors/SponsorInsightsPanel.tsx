@@ -40,7 +40,7 @@ export function SponsorInsightsPanel({
   return (
     <div className="overflow-hidden rounded-lg border border-border">
       <div className="border-b border-border bg-surface px-4 py-2 text-sm font-medium text-text">
-        Employers sponsoring {occupationLabel} in {countyLabel} (FY2025)
+        Employers sponsoring {occupationLabel} in {countyLabel} (FY2026)
       </div>
       <div className="overflow-x-auto">
         <table className="w-full text-sm">

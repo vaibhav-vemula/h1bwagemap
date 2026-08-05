@@ -1,8 +1,10 @@
 /**
- * Downloads the 4 quarterly FY2025 LCA disclosure files (H-1B, H-1B1, E-3
+ * Downloads the quarterly FY2026 LCA disclosure files (H-1B, H-1B1, E-3
  * combined; filtered here to H-1B only), streams each with exceljs's
  * WorkbookReader (files run 80-145MB, too large to parse fully in memory),
- * and bulk-loads into lca_filings.
+ * and bulk-loads into lca_filings. Quarters DOL hasn't published yet are
+ * skipped (404) rather than failing the run — rerun this script as later
+ * quarters become available to backfill them.
  *
  * Run: npm run pipeline:lca
  */
@@ -17,7 +19,7 @@ import { loadCountyFipsCrosswalk, loadZipFipsCrosswalk } from "./lib/county-fips
 import { batch, createPipelinePool } from "./lib/db";
 import { lookupWorksiteFips } from "./lib/lca-county-lookup";
 
-const FILING_YEAR = "FY2025";
+const FILING_YEAR = "FY2026";
 const QUARTERS = ["Q1", "Q2", "Q3", "Q4"];
 const BASE_URL = "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs";
 
@@ -37,12 +39,15 @@ interface Crosswalks {
   zip: ReturnType<typeof loadZipFipsCrosswalk>;
 }
 
-async function downloadToFile(url: string, destPath: string) {
+/** Returns false (without writing destPath) if DOL hasn't published this quarter yet. */
+async function downloadToFile(url: string, destPath: string): Promise<boolean> {
   const res = await fetch(url);
+  if (res.status === 404) return false;
   if (!res.ok || !res.body) {
     throw new Error(`Failed to download ${url}: ${res.status} ${res.statusText}`);
   }
   await pipeline(Readable.fromWeb(res.body as never), createWriteStream(destPath));
+  return true;
 }
 
 function excelValueToString(v: unknown): string | null {
@@ -179,7 +184,7 @@ async function main() {
     county: loadCountyFipsCrosswalk(),
     zip: loadZipFipsCrosswalk(),
   };
-  const tmpDir = await mkdtemp(path.join(tmpdir(), "lca-fy2025-"));
+  const tmpDir = await mkdtemp(path.join(tmpdir(), "lca-fy2026-"));
 
   try {
     const pool = createPipelinePool();
@@ -191,7 +196,11 @@ async function main() {
       const url = `${BASE_URL}/LCA_Disclosure_Data_${FILING_YEAR}_${quarter}.xlsx`;
       const filePath = path.join(tmpDir, `${quarter}.xlsx`);
       console.log(`Downloading ${quarter}: ${url}`);
-      await downloadToFile(url, filePath);
+      const downloaded = await downloadToFile(url, filePath);
+      if (!downloaded) {
+        console.log(`  ${quarter} not published by DOL yet, skipping.`);
+        continue;
+      }
 
       console.log(`Parsing ${quarter} ...`);
       const rows = await parseQuarterFile(filePath, crosswalks);
